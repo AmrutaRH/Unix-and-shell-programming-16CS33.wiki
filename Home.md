@@ -1,4 +1,4 @@
-![](https://github.com/AmrutaRH/Unix-and-shell-programming-16CS33/blob/master/1command.PNG)# bzip2recover command
+# bzip2recover command
 ![](https://github.com/AmrutaRH/Unix-and-shell-programming-16CS33/blob/master/command.PNG)
 ## -q --quiet
 Suppress non-essential warning messages. Messages pertaining to I/O errors and other critical events will not be suppressed.
@@ -9,6 +9,7 @@ Verbose mode -- show the compression ratio for each file processed. Further -v's
 ![](https://github.com/AmrutaRH/Unix-and-shell-programming-16CS33/blob/master/vcommand.PNG)
 ## -h --help
 Print a help message and exit.
+![](https://github.com/AmrutaRH/Unix-and-shell-programming-16CS33/blob/master/hcommand.PNG)
 
 
 ## -L --license -V --version
