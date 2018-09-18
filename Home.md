@@ -6,9 +6,10 @@ Suppress non-essential warning messages. Messages pertaining to I/O errors and o
 
 ## -v --verbose
 Verbose mode -- show the compression ratio for each file processed. Further -v's increase the verbosity level, spewing out lots of information which is primarily of interest for diagnostic purposes.
-
+![](https://github.com/AmrutaRH/Unix-and-shell-programming-16CS33/blob/master/vcommand.PNG)
 ## -h --help
 Print a help message and exit.
+
 ## -L --license -V --version
 Display the software version, license terms and conditions.
 ## -1 (or --fast) to -9 (or --best)
